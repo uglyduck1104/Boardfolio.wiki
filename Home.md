@@ -1,1 +1,2 @@
-# [1. 개발 명세](https://github.com/Yongjunlee-uglyduck/TheUglyDuckling/wiki/001.-%EA%B0%9C%EB%B0%9C-%EB%AA%85%EC%84%B8)
+# [1. 개발명세](https://github.com/Yongjunlee-uglyduck/TheUglyDuckling/wiki/001.-%EA%B0%9C%EB%B0%9C-%EB%AA%85%EC%84%B8)
+# [2. 개발정리](https://github.com/Yongjunlee-uglyduck/TheUglyDuckling/wiki/002.-%EA%B0%9C%EB%B0%9C%EC%A0%95%EB%A6%AC)
